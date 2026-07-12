@@ -1,47 +1,21 @@
-# Hi there, I'm Abdullah! 👋
+### Hey there 👋
 
-I am a **Computer Engineering Graduate** based in Istanbul, Türkiye, specializing in building full-stack applications with an AI/ML and Computer Vision focus. Currently leveling up my skills in deep learning while seeking my next professional opportunity.
+I'm **Abdullah**, a Computer Engineering grad based in Istanbul 🇹🇷
 
----
+I build full-stack apps with an AI/ML and computer vision focus.
 
-### 🚀 Featured Project
-**AI-Powered Fake News Detector (Thesis Project)**
-*   **Backend:** Django REST Framework
-*   **Frontend:** React Native (Mobile)
-*   **ML Core:** Logistic Regression model trained on curated real-world datasets to identify misinformation in real time.
-*   👉 *[Check out the repository here!](https://github.com/abdullahl4gnd/AI-fake-news-detector)*
+For my thesis, I built an AI-powered fake news detector — Django REST backend, React Native frontend, a logistic regression model trained on real news data.
 
----
+My main tech stack is Python, Django REST, React Native, and TypeScript. My go-to tools for ML are TensorFlow and PyTorch.
 
-### 🛠️ Tech Stack & Tools
+I'm currently job hunting, and studying deep learning on the side to level up.
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Python, TypeScript, JavaScript, SQL |
-| **Backend & Databases** | Django REST Framework, PostgreSQL, MySQL |
-| **Frontend & Mobile** | React Native, React.js |
-| **AI / Machine Learning** | TensorFlow, PyTorch, Scikit-Learn |
-| **Tools & DevOps** | Git, Docker, Postman, LaTeX |
+**Fun facts:**
+- Competitive Call of Duty player 🎮
+- I fish when I need to disconnect
+- Turkish, Arabic, and English — I switch between all three daily
 
----
-
-### 🧠 Current Focus
-*   🔭 **Looking for:** Full-Time Backend / AI Engineering roles.
-*   📚 **Learning:** Advanced Deep Learning architectures and Computer Vision optimization.
-*   🗣️ **Languages:** Fluent in English, Arabic, and Turkish (daily multi-tasker!).
-
----
-
-### 🎣 Beyond the Code
-*   🎮 **Competitive Gaming:** Active Call of Duty player—strategic thinking, quick reflexes, and teamwork translate directly to clean code.
-*   🌊 **Disconnecting:** When I need to reset my brain, you'll find me fishing along the Bosphorus.
-
----
-
-### 🤝 Connect with Me
-
-Let's build something impactful together or chat about the latest in AI!
-
-*   💼 [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME) <!-- Replace with your actual username -->
-*   📸 [Instagram](https://www.instagram.com/YOUR_INSTAGRAM_USERNAME) <!-- Replace with your actual username -->
-*   📧 [abdullahl4gnd@gmail.com](mailto:abdullahl4gnd@gmail.com)
+**Reach me:**
+- 💼 [LinkedIn](https://www.linkedin.com/in/abdullah-firas-fawzi-al-obaidi-ba9909370)
+- 📸 [Instagram](https://www.instagram.com/l6gnd)
+- 📧 abdullahl4gnd@gmail.com
